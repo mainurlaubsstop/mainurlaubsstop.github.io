@@ -71,8 +71,18 @@
       "duration": 3
     },
     {
-      "start": "2027-11-28",
-      "end": "2028-05-27",
+      "start": "2027-09-18",
+      "end": "2027-09-19",
+      "summary": "CLOSED - Not available",
+      "status": "booked",
+      "source": "booking_com",
+      "isBookingCom": true,
+      "isBookingServer": false,
+      "duration": 1
+    },
+    {
+      "start": "2027-11-29",
+      "end": "2028-05-28",
       "summary": "CLOSED - Not available",
       "status": "booked",
       "source": "booking_com",
@@ -82,14 +92,14 @@
     }
   ],
   "summary": {
-    "totalEvents": 8,
-    "bookedDays": 8,
-    "nextAvailableDate": "2026-11-27",
+    "totalEvents": 9,
+    "bookedDays": 9,
+    "nextAvailableDate": "2026-11-28",
     "sources": {
-      "primary": 8,
+      "primary": 9,
       "secondary": 0,
-      "merged": 8
+      "merged": 9
     }
   },
-  "lastUpdated": "2026-11-27T10:09:21.526Z"
+  "lastUpdated": "2026-11-28T18:12:42.760Z"
 }
