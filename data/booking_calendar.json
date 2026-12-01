@@ -81,14 +81,14 @@
       "duration": 1
     },
     {
-      "start": "2027-11-30",
+      "start": "2027-12-02",
       "end": "2028-06-01",
       "summary": "CLOSED - Not available",
       "status": "booked",
       "source": "booking_com",
       "isBookingCom": true,
       "isBookingServer": false,
-      "duration": 184
+      "duration": 182
     }
   ],
   "summary": {
@@ -101,5 +101,5 @@
       "merged": 9
     }
   },
-  "lastUpdated": "2026-12-01T00:25:11.792Z"
+  "lastUpdated": "2026-12-01T16:19:28.204Z"
 }
