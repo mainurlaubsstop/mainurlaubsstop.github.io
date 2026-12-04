@@ -81,8 +81,8 @@
       "duration": 1
     },
     {
-      "start": "2027-12-04",
-      "end": "2028-06-03",
+      "start": "2027-12-05",
+      "end": "2028-06-04",
       "summary": "CLOSED - Not available",
       "status": "booked",
       "source": "booking_com",
@@ -94,12 +94,12 @@
   "summary": {
     "totalEvents": 9,
     "bookedDays": 9,
-    "nextAvailableDate": "2026-12-03",
+    "nextAvailableDate": "2026-12-04",
     "sources": {
       "primary": 9,
       "secondary": 0,
       "merged": 9
     }
   },
-  "lastUpdated": "2026-12-03T16:12:37.153Z"
+  "lastUpdated": "2026-12-04T08:55:55.498Z"
 }
