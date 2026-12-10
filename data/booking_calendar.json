@@ -1,14 +1,14 @@
 {
   "events": [
     {
-      "start": "2026-12-09",
+      "start": "2026-12-10",
       "end": "2026-12-14",
       "summary": "CLOSED - Not available",
       "status": "booked",
       "source": "booking_com",
       "isBookingCom": true,
       "isBookingServer": false,
-      "duration": 5
+      "duration": 4
     },
     {
       "start": "2026-12-23",
@@ -81,8 +81,8 @@
       "duration": 1
     },
     {
-      "start": "2027-12-10",
-      "end": "2028-06-09",
+      "start": "2027-12-11",
+      "end": "2028-06-10",
       "summary": "CLOSED - Not available",
       "status": "booked",
       "source": "booking_com",
@@ -101,5 +101,5 @@
       "merged": 9
     }
   },
-  "lastUpdated": "2026-12-09T06:49:44.474Z"
+  "lastUpdated": "2026-12-10T09:58:49.006Z"
 }
