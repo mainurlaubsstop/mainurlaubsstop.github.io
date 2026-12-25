@@ -84,12 +84,12 @@
   "summary": {
     "totalEvents": 8,
     "bookedDays": 8,
-    "nextAvailableDate": "2026-12-24",
+    "nextAvailableDate": "2026-12-27",
     "sources": {
       "primary": 8,
       "secondary": 0,
       "merged": 8
     }
   },
-  "lastUpdated": "2026-12-24T23:35:12.865Z"
+  "lastUpdated": "2026-12-25T03:19:25.663Z"
 }
