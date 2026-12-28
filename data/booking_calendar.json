@@ -74,12 +74,12 @@
   "summary": {
     "totalEvents": 7,
     "bookedDays": 7,
-    "nextAvailableDate": "2026-12-27",
+    "nextAvailableDate": "2026-12-28",
     "sources": {
       "primary": 7,
       "secondary": 0,
       "merged": 7
     }
   },
-  "lastUpdated": "2026-12-27T23:25:21.101Z"
+  "lastUpdated": "2026-12-28T03:00:09.761Z"
 }
