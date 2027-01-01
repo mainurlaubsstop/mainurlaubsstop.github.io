@@ -1,14 +1,24 @@
 {
   "events": [
     {
-      "start": "2027-01-01",
+      "start": "2027-01-02",
       "end": "2027-01-06",
       "summary": "CLOSED - Not available",
       "status": "booked",
       "source": "booking_com",
       "isBookingCom": true,
       "isBookingServer": false,
-      "duration": 5
+      "duration": 4
+    },
+    {
+      "start": "2027-01-07",
+      "end": "2027-01-08",
+      "summary": "CLOSED - Not available",
+      "status": "booked",
+      "source": "booking_com",
+      "isBookingCom": true,
+      "isBookingServer": false,
+      "duration": 1
     },
     {
       "start": "2027-04-26",
@@ -72,24 +82,24 @@
     },
     {
       "start": "2028-01-02",
-      "end": "2028-07-01",
+      "end": "2028-07-02",
       "summary": "CLOSED - Not available",
       "status": "booked",
       "source": "booking_com",
       "isBookingCom": true,
       "isBookingServer": false,
-      "duration": 181
+      "duration": 182
     }
   ],
   "summary": {
-    "totalEvents": 8,
-    "bookedDays": 8,
-    "nextAvailableDate": "2027-01-06",
+    "totalEvents": 9,
+    "bookedDays": 9,
+    "nextAvailableDate": "2027-01-01",
     "sources": {
-      "primary": 8,
+      "primary": 9,
       "secondary": 0,
-      "merged": 8
+      "merged": 9
     }
   },
-  "lastUpdated": "2027-01-01T10:02:27.078Z"
+  "lastUpdated": "2027-01-01T23:28:22.754Z"
 }
