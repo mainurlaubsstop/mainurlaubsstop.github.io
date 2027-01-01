@@ -62,24 +62,34 @@
     },
     {
       "start": "2027-12-28",
+      "end": "2028-01-01",
+      "summary": "CLOSED - Not available",
+      "status": "booked",
+      "source": "booking_com",
+      "isBookingCom": true,
+      "isBookingServer": false,
+      "duration": 4
+    },
+    {
+      "start": "2028-01-02",
       "end": "2028-07-01",
       "summary": "CLOSED - Not available",
       "status": "booked",
       "source": "booking_com",
       "isBookingCom": true,
       "isBookingServer": false,
-      "duration": 186
+      "duration": 181
     }
   ],
   "summary": {
-    "totalEvents": 7,
-    "bookedDays": 7,
+    "totalEvents": 8,
+    "bookedDays": 8,
     "nextAvailableDate": "2027-01-06",
     "sources": {
-      "primary": 7,
+      "primary": 8,
       "secondary": 0,
-      "merged": 7
+      "merged": 8
     }
   },
-  "lastUpdated": "2027-01-01T02:29:46.363Z"
+  "lastUpdated": "2027-01-01T10:02:27.078Z"
 }
